@@ -1,5 +1,7 @@
 The **ESPKnack Panel** Interface allows control of the **ESPKnack**, once all is mounted in an encloser, such as the DIN Enclosure.
 
+![ESPKnack DIN Enclosure](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Datasheets%20and%20Information/ESPKnack%20Proto%20DIN%20Enclosure.png)
+
 ### Header
 
 A 12 way JST 1mm header is provided on both main and panel boards, and connected via a supplied cable.
