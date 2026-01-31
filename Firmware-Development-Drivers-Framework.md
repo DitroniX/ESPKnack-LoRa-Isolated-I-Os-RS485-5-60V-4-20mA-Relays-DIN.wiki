@@ -10,4 +10,4 @@ Examples of native development board drivers which supports **ESPKnack** UART po
 **ESPKnack** can be configured to these environment / board examples
 adafruit_feather_esp32c6  or  esp32-c6-devkitm-1
 
-[Platform IO Configuration](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/wiki/PlatformIO-Configuration)
+[Platform IO Configuration](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/wiki/PlatformIO-Configuration)
