@@ -1,4 +1,4 @@
-The **ESPRanger** includes a Texas Instruments TMP102.
+The **ESPKnack** includes a Texas Instruments TMP102.
 
 * Digital Temperature Sensor
 * Accuracy 0.5°C (–25°C to +85°C)
