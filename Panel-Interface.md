@@ -1,4 +1,4 @@
-The **ESPKnack Panel** Interface allows control of the **ESPKnack**, once all is mounted in an encloser, such as the DIM Enclosure.
+The **ESPKnack Panel** Interface allows control of the **ESPKnack**, once all is mounted in an encloser, such as the DIN Enclosure.
 
 ### Header
 
