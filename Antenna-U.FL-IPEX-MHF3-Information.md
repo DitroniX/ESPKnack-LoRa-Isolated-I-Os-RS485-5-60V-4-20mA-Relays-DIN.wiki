@@ -5,8 +5,6 @@ The **ESPKnack** has an ESP32-C6-MINI-1U-H4 fitted, this has a special miniature
 * MHF3 has a Mating Height of 1.6mm
 * MHF4 has a Mating Height of 1.2mm
 
-![alt](url)
-
 ### U.FL IPEX MHF3
 
 ![](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Datasheets%20and%20Information/IPEX%20U.FL%20MHF4%20RF%20Connector.jpg)
