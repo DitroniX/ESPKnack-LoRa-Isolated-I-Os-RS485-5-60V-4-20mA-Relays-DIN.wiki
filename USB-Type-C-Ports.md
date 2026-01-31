@@ -45,9 +45,9 @@ Either USB Port can also power 5V to the board.
 
 If the **ESPKnack Panel Interface** is connected, then this has an additional Type C USB Port.  This is _paralleled _ with the main **ESPKnack** UART USB Interface.
 
-_Note: 
+_Note:_
 
-You cannot use both the **ESPKnack** UART USB and the **ESP32-C6 USB Port** at the same time._  You can though use the ESPKnack C6 USB and the **ESPKnack Panel Interface** USB ports simultaneously.
+__You cannot use both the **ESPKnack** UART USB and the **ESP32-C6 USB Port** at the same time._  You can though use the ESPKnack C6 USB and the **ESPKnack Panel Interface** USB ports simultaneously._
 
 # **Secondary ESP32-C6 USB Port Power**
 
