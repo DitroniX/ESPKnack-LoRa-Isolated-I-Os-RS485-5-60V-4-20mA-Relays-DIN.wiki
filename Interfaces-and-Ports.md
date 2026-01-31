@@ -93,3 +93,19 @@ SPI  is used for the following device:
  - ADC1 - 4-20mA Current Loop
  - ADC2 - Analogue Voltage Input (Direct Connection to Terminal Header)
  - ADC3 - Analogue Voltage Input (Direct Connection to Terminal Header)
+
+
+## Expansion Header
+
+* 1 - Ground
+* 2 - 3V3
+* 3 - 5V
+* 4 - GP02
+* 5 - SCL
+* 6 - SDA
+* 7 - /PGM
+* 8 - /RST
+* 9 - RGB LED (GP08)
+* 10 - USB UART D-
+* 11 - USB UART D+
+* 12 - Ground
