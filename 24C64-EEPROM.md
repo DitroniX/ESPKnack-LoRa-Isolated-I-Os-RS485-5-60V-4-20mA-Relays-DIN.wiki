@@ -10,6 +10,7 @@ The **ESPKnack** includes a 24C64 (P24C64C), EEPROM
 * Logging
 * I2C Commands
 * Supported by Various Libraries
+* Package DFN-8-EP(3x2)
 
 ### Datasheet
 
