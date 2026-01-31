@@ -52,3 +52,9 @@ You cannot use both the **ESPKnack** UART USB and the **ESP32-C6 USB Port** at t
 # **Secondary ESP32-C6 USB Port Power**
 
 You can use the **ESPKnack Panel Interface** to power the complete **ESPKnack**, such as when developing firmware.
+
+# **External DC Power and Type Connected**
+
+You can safely power the ESPKnack using the 5-60V DC Input, whilst any (2 x Main USB or 1 x Panel USB), of the Type C interfaces are connected.
+
+All of the boards USB ports are protected by separate Schottky diodes.
