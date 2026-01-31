@@ -1,4 +1,4 @@
-Examples of native development board drivers which supports **ESPKnack ** UART port for flashing and serial terminal:
+Examples of native development board drivers which supports **ESPKnack** UART port for flashing and serial terminal:
 
 * Adafruit Feather ESP32-C6
 * DFRobot Beetle ESP32-C6
@@ -7,7 +7,7 @@ Examples of native development board drivers which supports **ESPKnack ** UART p
 * Olimex ESP32-C6 EVB
 * ESP32-C6-DevKitM-1 (PIO framework = espidf)
 
-**ESPKnack ** can be configured to these environment / board examples
+**ESPKnack** can be configured to these environment / board examples
 adafruit_feather_esp32c6  or  esp32-c6-devkitm-1
 
 [Platform IO Configuration](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/wiki/PlatformIO-Configuration)
