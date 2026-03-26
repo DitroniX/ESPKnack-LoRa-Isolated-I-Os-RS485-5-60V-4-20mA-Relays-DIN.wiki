@@ -26,33 +26,33 @@ GREEN Led = RX Received
 ### Example Serial Monitor Output
     
     [SX1262] Initializing ... [SX1262] Initializing ... Initialise Success!
-    
+
     Ready!
     
-    ESPKnack MAC Address:	10:20:BA:F5:25:50
+    ESPKnack MAC Address:	10:20:BA:F5:25:40
     
     ESPKnack - LoRa Point-to-Point Messaging
     
     Press USER Button to send Message
     
-    Button Pressed	Sending: 			TX: Hello from ESPRanger 4087F1BC  #0
+    Button Pressed	Sending: 			TX: Hello from ESPKnack 408278CC  #0
     
-    Button Pressed	Sending: 			TX: Hello from ESPRanger 4087F1BC  #1
+    Button Pressed	Sending: 			TX: Hello from ESPKnack 408278CC  #1
     
-    Received:  RSSI: -39.00 dBm   SNR: 10.50 dB	RX: Hello from ESPRanger 408278CC  #0
+    Button Pressed	Sending: 			TX: Hello from ESPKnack 408278CC  #2
     
-    Received:  RSSI: -39.00 dBm   SNR: 11.00 dB	RX: Hello from ESPRanger 408278CC  #1
+    Button Pressed	Sending: 			TX: Hello from ESPKnack 408278CC  #3
     
-    Received:  RSSI: -39.00 dBm   SNR: 11.00 dB	RX: Hello from ESPRanger 408278CC  #2
+    Received:  RSSI: -37.00 dBm   SNR: 10.00 dB	RX: Hello from AQIL 4087F30C  #0  #3
     
-    Received:  RSSI: -39.00 dBm   SNR: 10.50 dB	RX: Hello from ESPRanger 408278CC  #3
+    Received:  RSSI: -31.00 dBm   SNR: 10.25 dB	RX: Hello from ESPRanger #0C  #0  #3
     
-    Button Pressed	Sending: 			TX: Hello from ESPRanger 4087F1BC  #2
+    Received:  RSSI: -31.00 dBm   SNR: 10.00 dB	RX: Hello from ESPRanger #1C  #0  #3
     
-    Button Pressed	Sending: 			TX: Hello from ESPRanger 4087F1BC  #3
+    Button Pressed	Sending: 			TX: Hello from ESPKnack 408278CC  #4
     
-    Received:  RSSI: -39.00 dBm   SNR: 10.50 dB	RX: Hello from ESPRanger 408278CC  #4
+    Received:  RSSI: -38.00 dBm   SNR: 11.00 dB	RX: Hello from AQIL 4087F30C  #2  #4
     
-    Received:  RSSI: -39.00 dBm   SNR: 10.75 dB	RX: Hello from ESPRanger 408278CC  #5
+    Button Pressed	Sending: 			TX: Hello from ESPKnack 408278CC  #5
     
-    Received:  RSSI: -39.00 dBm   SNR: 10.50 dB	RX: Hello from ESPRanger 408278CC  #6
+    Button Pressed	Sending: 			TX: Hello from ESPKnack 408278CC  #6
