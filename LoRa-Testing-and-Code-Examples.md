@@ -36,13 +36,23 @@ ESPKnack - LoRa Point-to-Point Messaging
 Press USER Button to send Message
 
 Button Pressed	Sending: 			TX: Hello from ESPRanger 4087F1BC  #0
+
 Button Pressed	Sending: 			TX: Hello from ESPRanger 4087F1BC  #1
+
 Received:  RSSI: -39.00 dBm   SNR: 10.50 dB	RX: Hello from ESPRanger 408278CC  #0
+
 Received:  RSSI: -39.00 dBm   SNR: 11.00 dB	RX: Hello from ESPRanger 408278CC  #1
+
 Received:  RSSI: -39.00 dBm   SNR: 11.00 dB	RX: Hello from ESPRanger 408278CC  #2
+
 Received:  RSSI: -39.00 dBm   SNR: 10.50 dB	RX: Hello from ESPRanger 408278CC  #3
+
 Button Pressed	Sending: 			TX: Hello from ESPRanger 4087F1BC  #2
+
 Button Pressed	Sending: 			TX: Hello from ESPRanger 4087F1BC  #3
+
 Received:  RSSI: -39.00 dBm   SNR: 10.50 dB	RX: Hello from ESPRanger 408278CC  #4
+
 Received:  RSSI: -39.00 dBm   SNR: 10.75 dB	RX: Hello from ESPRanger 408278CC  #5
+
 Received:  RSSI: -39.00 dBm   SNR: 10.50 dB	RX: Hello from ESPRanger 408278CC  #6
