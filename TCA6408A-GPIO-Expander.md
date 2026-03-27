@@ -10,11 +10,12 @@ The ports are are connected as follows:
 
 **Outputs**
 * P4 - OPTO_OUT (Via OPTO Isolator to Differential Output)
+* P6 - GPIO_P6 Relay 1
+* P7 - GPIO_P7 Relay 2
 
 **Input or Output**
 * P5 - GPIO_P5 (Direct Connection to Terminal Header)
-* P6 - GPIO_P6 (Direct Connection to Terminal Header)
-* P7 - GPIO_P7 (Direct Connection to Terminal Header)
+
 
 ### Datasheet
 
