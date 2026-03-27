@@ -12,7 +12,7 @@ Two SJT 1mm headers are provided, which allows internal connections to SPI and E
 
 ## RTC Battery
 
-A standard 1mm 2 pin header (BM02B-SRSS), such as used on the Raspberry Pi 5, is provided for an optional RTC CR2032 Battery.
+A standard 1mm 2 pin header (BM02B-SRSS), such as used on the Raspberry Pi 5, is provided for an optional RTC CR2032 Lithium Battery.  This is a standard non-rechargeable 3V Coin Cell.
 
 ## ESPKnack Connections
 
