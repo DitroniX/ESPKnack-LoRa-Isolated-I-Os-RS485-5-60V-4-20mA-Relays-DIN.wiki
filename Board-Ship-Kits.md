@@ -13,7 +13,7 @@ Each ESPKnack board will be packaged complete with:
 
 ## ESPKnack Display Panel
 
-* 1 x 12w to 12w JST 1mm loom, approx 100mm length.
-* 1 x 6w to 6w JST 1mm loom, approx 100mm length.
+* 1 x 12w to 12w JST 1mm loom (pin to pin), approx. 100mm length.
+* 1 x 6w to 6w JST 1mm loom (pin to pin), approx. 100mm length.
 
 ![ESPKnack Display Panel](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Datasheets%20and%20Information/ESPKnack%20Display%20Panel%20%20(Ship%20Kit).png)
