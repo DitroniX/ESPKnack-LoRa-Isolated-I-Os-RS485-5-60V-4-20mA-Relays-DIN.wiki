@@ -20,7 +20,7 @@ Both relays have an associated courtesy LED indicator on the board.
 
 ## Galvanic Isolation
 
-Galvanic Isolation is provided for both Relays, this enables DC or AC Mains to be safely switched, if required.
+Galvanic Isolation is provided for both Relays, this enables DC, or AC Mains, to be safely switched, if required.
 
 ![ESPKnack Relay Galvanic Isolation](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Datasheets%20and%20Information/ESPKnack%20Relay%20Galvanic%20Isolation.png)
 
