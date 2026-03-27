@@ -24,5 +24,7 @@ Galvanic Isolation is provided for both Relays, this enables DC, or AC Mains, to
 
 The Relay contacts NO/NC are also isolated from the PCB ground plane.
 
+The **ESPKnack** uses Grounded mounting holes, for additional safety - this allows bonding to Earth via chassis - where required.
+
 ![ESPKnack Relay Galvanic Isolation](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Datasheets%20and%20Information/ESPKnack%20Relay%20Galvanic%20Isolation.png)
 
