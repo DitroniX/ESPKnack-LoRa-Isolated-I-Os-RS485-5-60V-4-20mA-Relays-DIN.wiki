@@ -18,13 +18,17 @@ This enables 3V3 Power to the LoRa E22-900M22S Module.  Normally, this would be 
 
 This enables increase voltage to ADC 3 Input.  Normally, this would be fitted, if you are measuring 0 to 75V.
 
-If the jumper is not fitted, the ADC 3 input, would be 0 to 3V3.  Important to ensure this is not exceeded.
+If the jumper is not fitted, the ADC 3 input, would be 0 to 3V3.  
+
+* Important to ensure this voltage is not exceeded and for safety, fitting this jumper would help protect the ADC from accidental over-voltage.
 
 ### ADC2 HV Enable
 
 This enables increase voltage to ADC 2 Input.  Normally, this would be fitted, if you are measuring 0 to 75V.
 
-If the jumper is not fitted, the ADC 2 input, would be 0 to 3V3.  Important to ensure this is not exceeded.
+If the jumper is not fitted, the ADC 2 input, would be 0 to 3V3.  
+
+* Important to ensure this voltage is not exceeded and for safety, fitting this jumper would help protect the ADC from accidental over-voltage.
 
 ### VCC Out Select
 
