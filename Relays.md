@@ -1,0 +1,26 @@
+The **ESPKnack** has two independent relays.
+
+## Relays Specification
+
+Normally Open and Closed contacts on the Terminal Block
+
+* Maximum of 10A @ 30V DC
+* Maximum of 10A @ 250V AC
+
+![ESPKnack Relays](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Datasheets%20and%20Information/ESPKnack%20Relays.png)
+
+## Interfacing
+
+The relays are connected to the TCA6408A GPIO Expander via a FET to the 5V VCC.
+
+* Relay 1 - GPIO P6
+* Relay 2 - GPIO P7
+
+Both relays have an associated courtesy LED indicator on the board.
+
+## Galvanic Isolation
+
+Galvanic Isolation is provided for both Relays, this enables DC or AC Mains to be safely switched, if required.
+
+![ESPKnack Relay Galvanic Isolation](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Datasheets%20and%20Information/ESPKnack%20Relay%20Galvanic%20Isolation.png)
+
