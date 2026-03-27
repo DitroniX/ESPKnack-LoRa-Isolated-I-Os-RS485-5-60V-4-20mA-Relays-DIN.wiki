@@ -17,3 +17,5 @@ A standard 1mm 2 pin header (BM02B-SRSS), such as used on the Raspberry Pi 5, is
 ## ESPKnack Connections
 
 ![ESPKnack Connections](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Datasheets%20and%20Information/ESPKnack%20Connections.PNG)
+
+![ESPKnack System](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Datasheets%20and%20Information/ESPKnack%20System.PNG)
