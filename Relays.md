@@ -7,6 +7,13 @@ Normally Open and Closed contacts on the Terminal Block
 * Maximum of 10A @ 30V DC
 * Maximum of 10A @ 250V AC
 
+
+### Mains Voltage Switching
+
+Whilst the relay are capable of switching AC mains voltages, it is always better, and safer, to only switch lower voltages on the board.  
+
+Ideally, if needing to switch mains high voltages, using the **ESPKnack** relay to switch an external larger relay for Mains.
+
 ![ESPKnack Relays](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Datasheets%20and%20Information/ESPKnack%20Relays.png)
 
 ## Interfacing
