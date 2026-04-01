@@ -10,7 +10,7 @@ Normally Open and Closed contacts on the Terminal Block
 
 ### Mains Voltage Switching
 
-Whilst the relay are capable of switching AC mains voltages, it is always better, and safer, to only switch lower voltages on the board.  
+Whilst the relays are capable of switching AC mains voltages, it is always better, and safer, to only switch lower voltages on the board.  
 
 Ideally, if needing to switch mains high voltages, using the **ESPKnack** relay to switch an external larger relay for Mains.
 
