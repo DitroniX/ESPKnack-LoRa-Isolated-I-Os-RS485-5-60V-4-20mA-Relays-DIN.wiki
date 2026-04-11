@@ -20,8 +20,8 @@ Ideally, if needing to switch mains high voltages, using the **ESPKnack** relay 
 
 The relays are connected to the TCA6408A GPIO Expander via a FET to the 5V VCC.
 
-* Relay 1 - GPIO P6
-* Relay 2 - GPIO P7
+* Relay 1 - GPIO P7
+* Relay 2 - GPIO P6
 
 Both relays have an associated courtesy LED indicator on the board.
 
