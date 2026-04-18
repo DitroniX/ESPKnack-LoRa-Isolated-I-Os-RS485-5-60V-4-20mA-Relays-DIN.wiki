@@ -2,7 +2,7 @@ As a **FreeRTOS** example for **ESPKnack**, some code was quickly required and a
 
 GROK's code certainly was not initially 100% but the base looked well formatted and commented.
 
-The code needed some nurturing, partly from my own learning curve of how to 'talk' to GROK.  Updates were initially carried out by adding GROK requests following the code output and then a final manual tweak to add the TTN data.
+The multi-threading (task scheduling), code needed some light nurturing, partly from my own learning curve of how to 'talk' to GROK.  Updates were initially carried out by adding GROK requests following the code output and then a final manual tweak to add the TTN data.
 
 Appreciate this use of AI has implications but overall, I was impressed with what was produced, in such a small timeframe.  It certainly ticked the box, which in hardware development and testing, is a positive thing.
 
