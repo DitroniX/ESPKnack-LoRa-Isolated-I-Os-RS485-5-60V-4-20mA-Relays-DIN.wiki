@@ -7,7 +7,7 @@ Four inputs are assigned - ADC0 to ADC4.
 * ADC 2 - DC Input Voltage Sensing.  This is scaled 0-3V3 to 0-80V DC.
 * ADC 3 - DC Input Voltage Sensing.  This is scaled 0-3V3 to 0-80V DC.
 
-ADS2 and ADC3, maybe used either as 0 to 3V3 or scaled setting the high voltage jumpers on the board.  This scaling 0-80V DC to 0-3V3.
+ADS2 and ADC3, may be used either as 0 to 3V3 or scaled setting the high voltage jumpers on the board.  This scaling 0-80V DC to 0-3V3.
 
 Scaling Approx. for ADC0, ADC2, ADC3).
 
