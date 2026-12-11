@@ -2,7 +2,7 @@
 
 The **ESPKnack** uses a mix of I2C, SPI and UART for interfacing to the related devices.
 
-[Pin Matrix](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/wiki/GPIO-Pin-Matrix)
+[Pin Matrix](https://ditronix.github.io/projects/espknack/GPIO-Pin-Matrix.html)
 
 ## I2C
 
