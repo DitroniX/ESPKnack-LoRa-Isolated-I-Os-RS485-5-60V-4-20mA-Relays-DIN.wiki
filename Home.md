@@ -4,7 +4,7 @@
 
 ESPKnack is an ESP32-C6 controller with an SX1262 LoRa radio, galvanically isolated I/O and RS-485, 4–20 mA current-loop support, and relay outputs. It accepts a 5–60 V DC supply. The optional display panel adds local controls and a microSD slot.
 
-[Product brochure](https://ditronix.github.io/projects/espknack/brochure/) · [Firmware and code examples](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/tree/main/Code) · [Home Assistant and ESPHome](https://ditronix.github.io/projects/home-assistant/)
+[Product brochure](https://ditronix.github.io/projects/espknack/brochure/) · [Firmware and code examples](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Code/README.md) · [Home Assistant and ESPHome](https://ditronix.github.io/projects/home-assistant/)
 
 ## Start here
 
@@ -12,6 +12,12 @@ ESPKnack is an ESP32-C6 controller with an SX1262 LoRa radio, galvanically isola
 - [[Connections|Connections]] and [[expansion ports and pinouts|Expansion-Ports-and-Pinouts]]
 - [[Firmware development|Firmware-Development-Drivers-Framework]] and [[LoRa testing examples|LoRa-Testing-and-Code-Examples]]
 - [[Enclosure and display|ESPKnack-Enclosure-and-Display]] and [[board and kit contents|Board-Ship-Kits]]
+
+## SDK and code examples
+
+- [ESPKnack code index](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Code/README.md) lists all 34 Arduino sketches and both SDK examples.
+- [FreeRTOS SX1262 TTN SDK README](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Code/FreeRTOS/FreeRTOS_Example_SX1262_TTN_Send_Message_DX/README.md) covers event-triggered LoRaWAN uplinks.
+- [PlatformIO initial bring-up SDK README](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Code/PlatformIO/ESPKnack_Initial_BringUp/README.md) covers setup, function behaviour and the bench checks.
 
 ## Purchase
 
