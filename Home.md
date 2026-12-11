@@ -1,13 +1,21 @@
 [![ESPKnack LoRa Interface and Controller](https://raw.githubusercontent.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/main/Datasheets%20and%20Information/ESPKnack%20Logo.png)](https://ditronix.github.io/projects/espknack/brochure/)
 
-Welcome to the **ESPKnack**, LoRa, Isolated I/Os, RS485, 5-60V, 4-24mA, Relays, DIN SDK wiki!
+# ESPKnack
 
-**ESPKnack**
+ESPKnack is an ESP32-C6 controller with an SX1262 LoRa radio, galvanically isolated I/O and RS-485, 4–20 mA current-loop support, and relay outputs. It accepts a 5–60 V DC supply. The optional display panel adds local controls and a microSD slot.
 
-These WiKi pages are under development and include both **ESPKnack** and the **ESPKnack Panel** Interface.
+[Product brochure](https://ditronix.github.io/projects/espknack/brochure/) · [Firmware and code examples](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/tree/main/Code) · [Home Assistant and ESPHome](https://ditronix.github.io/projects/home-assistant/)
 
-Many pages are provided and you will need to click on the 'show more pages', at the contents footer, to see all the links.
+## Start here
 
+- [[Main board overview|ESPKnack-Main-Board]]
+- [[Connections|Connections]] and [[expansion ports and pinouts|Expansion-Ports-and-Pinouts]]
+- [[Firmware development|Firmware-Development-Drivers-Framework]] and [[LoRa testing examples|LoRa-Testing-and-Code-Examples]]
+- [[Enclosure and display|ESPKnack-Enclosure-and-Display]] and [[board and kit contents|Board-Ship-Kits]]
+
+## Purchase
+
+[ESPKnack board](https://ditronix.net/products/espknack-esp32-c6-iot-wi-fi-lora-sx1262-galvanically-isolated-interfaces-rs485-rtc) · [Complete kit](https://ditronix.net/products/espknack-kit-esp32-c6-iot-wi-fi-lora-sx1262-complete-kit)
 
 ![ESPKnack](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Datasheets%20and%20Information/ESPKnack%20-%20Feature%2016-9.png)
 
