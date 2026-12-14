@@ -4,11 +4,13 @@
 
 ## Latest updates
 
+- **14 December 2026 · Wiki pages reorganised.** On the Docs site, Wiki Home comes first and the other guides are listed alphabetically. Project updates now have their own page.
+
 -   26-05-30 - Boards in Stock, complete with optional Enclosure and Display Panel.
 
--   26-05-20 - Production Boards Arrived. Being Tested and Kitted.
-
 ## Repository update history
+
+-   26-05-20 - Production Boards Arrived. Being Tested and Kitted.
 
 Timeline Guide
 ![TimelineGuide](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Datasheets%20and%20Information/ESPKnack%20Guide%20Timeline.png)
