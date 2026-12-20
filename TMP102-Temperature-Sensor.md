@@ -28,7 +28,6 @@ The /Alert output, from the TMP102 Pin 3, is connected to Test Point only.  This
 
 This outputs primary function is an Active LOW Output upon a preset temperature Alert.
 
+## Related board reference
 
-
-
-
+[Board devices and functions](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/wiki/Board-Devices-and-Functions) connects the devices with their purpose, interfaces, and firmware references.

@@ -34,3 +34,6 @@ When a signal is sent down a cable there will be a reflection voltage which retu
 
 The **ESPKnack** has a Galvanically Isolated RS485 Interface, in order to allow easy interfacing to a wide range of products, both within Consumer Electronics, Industry, Farming, Manufacturing and Energy Monitoring Systems.
 
+## Related board reference
+
+[Board devices and functions](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/wiki/Board-Devices-and-Functions) connects the devices with their purpose, interfaces, and firmware references.

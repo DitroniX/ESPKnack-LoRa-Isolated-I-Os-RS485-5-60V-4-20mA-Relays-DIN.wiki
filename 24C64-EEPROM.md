@@ -27,8 +27,6 @@ Control of the 24C64 is via I2C using standard EEPROM libraries.  The address is
  * Hex 0x58 (88)	 EEPROM (Reserved Address)
  * Hex 0x68 (104)	 DS3231 RTC
 
+## Related board reference
 
-
-
-
-
+[Board devices and functions](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/wiki/Board-Devices-and-Functions) connects the devices with their purpose, interfaces, and firmware references.

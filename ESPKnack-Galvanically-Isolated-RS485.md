@@ -64,4 +64,8 @@ When a signal is sent down a cable there will be a reflection voltage which retu
 
 The  **ESPKnack**  has a built-in end of line 120-ohm termination resistor, fitted as standard.  This termination resistor is selectable using the 2mm on-board jumper.
 
-In normal operation, the  **ESPKnack**  would be expected to be at one end of the line. However, if this is not the case, you may remove the provided jumper, to disable the line resistor. 
+In normal operation, the  **ESPKnack**  would be expected to be at one end of the line. However, if this is not the case, you may remove the provided jumper, to disable the line resistor.
+
+## Related board reference
+
+[Board devices and functions](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/wiki/Board-Devices-and-Functions) connects the devices with their purpose, interfaces, and firmware references.

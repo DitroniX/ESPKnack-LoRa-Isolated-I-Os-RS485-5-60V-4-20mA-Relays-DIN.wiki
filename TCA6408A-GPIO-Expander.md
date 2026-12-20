@@ -37,3 +37,7 @@ Control of the TCA6408A is via I2C.  The address is 0x21.
 The /INT output from the TCA6408A (Pin 11), is connected to The ESP32-C6 GPIO 0.  This is pulled HIGH by default.
 
 This can be configured to detect input changes and maybe set a interrupt within your firmware.
+
+## Related board reference
+
+[Board devices and functions](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/wiki/Board-Devices-and-Functions) connects the devices with their purpose, interfaces, and firmware references.
