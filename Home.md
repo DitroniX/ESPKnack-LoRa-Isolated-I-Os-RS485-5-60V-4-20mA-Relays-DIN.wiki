@@ -33,3 +33,6 @@ ESPKnack is an ESP32-C6 controller with an SX1262 LoRa radio, galvanically isola
 ## Related board reference
 
 [Board devices and functions](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/wiki/Board-Devices-and-Functions) connects the devices with their purpose, interfaces, and firmware references.
+
+
+[Graphical board diagram and printable PDF](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/wiki/Board-Devices-and-Interfaces-Diagram) · [Schematic diagrams](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/wiki/Schematic-Diagrams)

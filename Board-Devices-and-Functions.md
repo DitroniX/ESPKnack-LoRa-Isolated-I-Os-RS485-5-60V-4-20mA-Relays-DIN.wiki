@@ -1,5 +1,17 @@
 # Board devices and functions
 
+<!-- board-diagram:start -->
+## Graphical board overview
+
+[Board devices and interfaces diagram](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/wiki/Board-Devices-and-Interfaces-Diagram) · [Board devices and functions](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/wiki/Board-Devices-and-Functions)
+
+<a href="https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Datasheets%20and%20Information/Diagrams/espknack-Board-Devices-and-Interfaces-1.2604.105-r2.pdf" target="_blank" rel="noopener noreferrer">Printable PDF — ESPKnack — A3 landscape</a>
+
+<a href="https://raw.githubusercontent.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/main/Datasheets%20and%20Information/Diagrams/espknack-Board-Devices-and-Interfaces-1.2604.105-r2.png" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/main/Datasheets%20and%20Information/Diagrams/espknack-Board-Devices-and-Interfaces-1.2604.105-r2.png" alt="ESPKnack board devices and interfaces diagram" /></a>
+
+Click a diagram to open the full-size image in a new tab. The diagram page also provides vector artwork and the schematic-to-diagram coverage detail.
+<!-- board-diagram:end -->
+
 This is the canonical device reference for **ESPKnack**. It explains what the main devices do and how firmware communicates with them. Code READMEs link here rather than maintaining another copy of the inventory.
 
 ## Hardware source and revision
