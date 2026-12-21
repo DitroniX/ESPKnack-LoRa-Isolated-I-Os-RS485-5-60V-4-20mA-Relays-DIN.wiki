@@ -1,6 +1,6 @@
-## [RS-485](https://ditronix.github.io/projects/espknack/What-is-RS%E2%80%90485.html)  Controller
+## [RS-485](https://ditronix.github.io/projects/espknack/What-is-RS-485.html)  Controller
 
-[](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/wiki/ESPRanger-RS%E2%80%90485/_edit#rs-485-controller)
+[](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/wiki/ESPRanger-RS-485/_edit#rs-485-controller)
 
 The  **ESPKnack**  uses a [Chipanalog CA-IS2092](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Datasheets%20and%20Information/CAIS2092x%20RS485%20ISO%20Datasheet.pdf) device, which supports the following features:
 

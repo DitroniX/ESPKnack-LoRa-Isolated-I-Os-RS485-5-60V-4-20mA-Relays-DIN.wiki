@@ -46,11 +46,11 @@ The fitted components, selected jumpers, and board revision determine the availa
 - [Firmware Development Drivers Framework](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/wiki/Firmware-Development-Drivers-Framework)
 - [GP2 Mixed Mode GPIO](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/wiki/GP2-Mixed-Mode-GPIO)
 - [GPIO Pin Matrix](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/wiki/GPIO-Pin-Matrix)
-- [RS‐485](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/wiki/RS%E2%80%90485)
+- [RS-485](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/wiki/RS-485)
 - [Schematic Diagrams](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/wiki/Schematic-Diagrams)
 - [TCA6408A GPIO Expander](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/wiki/TCA6408A-GPIO-Expander)
 - [TMP102 Temperature Sensor](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/wiki/TMP102-Temperature-Sensor)
-- [What is RS‐485](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/wiki/What-is-RS%E2%80%90485)
+- [What is RS-485](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/wiki/What-is-RS-485)
 
 ## Firmware and libraries
 
