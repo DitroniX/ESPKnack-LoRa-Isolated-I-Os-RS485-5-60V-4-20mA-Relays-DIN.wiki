@@ -1,3 +1,15 @@
+# ESPKnack schematic diagrams
+
+<!-- schematic-pdf-table:start -->
+## Schematic PDF downloads
+
+The colour PDF helps distinguish signals and connections when viewing the schematic on screen. The BK (black) PDF gives fine lines and small component labels stronger contrast, which can make them clearer on some printers, particularly in monochrome. Choose the version that reads best on your printer, and always use the drawing revision that matches your board.
+
+| Board revision | Colour PDF | BK (black) PDF |
+| --- | --- | --- |
+| 1.2604.105 | [Colour](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Datasheets%20and%20Information/ESPKnack%20ESP32-C6%20SX1262%20SDK%201.2604.105%20Schematic.pdf) | [BK (black)](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Datasheets%20and%20Information/ESPKnack%20ESP32-C6%20SX1262%20SDK%201.2604.105%20Schematic%20BLK.pdf) |
+<!-- schematic-pdf-table:end -->
+
 <!-- board-diagram:start -->
 ## Graphical board overview
 
@@ -10,23 +22,6 @@
 Open a diagram in a new tab. The browser fits it to the window; click the image there to zoom to 100%. The diagram page also provides vector artwork and the device and interface overview.
 <!-- board-diagram:end -->
 
-#### This is the ESPKnack Schematic Diagram
-
-![ESPKnack Schematic](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Datasheets%20and%20Information/ESPKnack%20ESP32-C6%20SX1262%20SDK%201.2604.105%20Schematic.png)
-
-#### ESPKnack Schematic PDF Views
-
-[ESPKnack Schematic PDF Mono](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Datasheets%20and%20Information/ESPKnack%20ESP32-C6%20SX1262%20SDK%201.2604.105%20Schematic%20BLK.pdf)
-
-[ESPKnack Schematic PDF Colour](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Datasheets%20and%20Information/ESPKnack%20ESP32-C6%20SX1262%20SDK%201.2604.105%20Schematic.pdf)
-
 ## Related board reference
 
 [Board devices and functions](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/wiki/Board-Devices-and-Functions) connects the devices with their purpose, interfaces, and firmware references.
-
-
-<!-- reviewed-schematic-pdfs:start -->
-## Reviewed schematic PDF downloads
-
-- [ESPKnack — 1.2604.105](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Datasheets%20and%20Information/ESPKnack%20ESP32-C6%20SX1262%20SDK%201.2604.105%20Schematic.pdf)
-<!-- reviewed-schematic-pdfs:end -->
