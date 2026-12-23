@@ -1,14 +1,34 @@
-[![ESPKnack LoRa Interface and Controller](https://raw.githubusercontent.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/main/Datasheets%20and%20Information/ESPKnack%20Logo.png)](https://ditronix.github.io/projects/espknack/brochure/)
-
 # ESPKnack
 
-ESPKnack is an ESP32-C6 controller with an SX1262 LoRa radio, galvanically isolated I/O and RS-485, 4–20 mA current-loop support, and relay outputs. It accepts a 5–60 V DC supply. The optional display panel adds local controls and a microSD slot.
+<!-- ditronix-project-overview -->
+ESPKnack brings together ESP32-C6, LoRa and sensor interfaces for connected monitoring and automation projects.
+<!-- /ditronix-project-overview -->
 
 <!-- ditronix-guide-links -->
 ## Find a guide
 
 [Jumper settings](https://docs.ditronix.net/projects/espknack/Jumpers) · [Board devices](https://docs.ditronix.net/projects/espknack/Board-Devices-and-Functions) · [Schematics](https://docs.ditronix.net/projects/espknack/Schematic-Diagrams) · [Board updates](https://docs.ditronix.net/projects/espknack/Updates) · [Discussions](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/discussions)
 <!-- /ditronix-guide-links -->
+
+<!-- ditronix-project-at-a-glance -->
+## Board at a glance
+
+| What it offers | Details |
+| --- | --- |
+| Processor | ESP32-C6 wireless MCU. |
+| Remote links | LoRa and isolated RS-485 interfaces. |
+| Sensing | 4–20 mA current-loop interface and board temperature sensing. |
+| Control | Isolated PWM/GPIO output and real-time clock. |
+| Power | Wide-input DC power supply; follow the board power guide. |
+<!-- /ditronix-project-at-a-glance -->
+
+[![ESPKnack LoRa Interface and Controller](https://raw.githubusercontent.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/main/Datasheets%20and%20Information/ESPKnack%20Logo.png)](https://ditronix.github.io/projects/espknack/brochure/)
+
+# ESPKnack
+
+ESPKnack is an ESP32-C6 controller with an SX1262 LoRa radio, galvanically isolated I/O and RS-485, 4–20 mA current-loop support, and relay outputs. It accepts a 5–60 V DC supply. The optional display panel adds local controls and a microSD slot.
+
+
 
 [Product brochure](https://ditronix.github.io/projects/espknack/brochure/) · [Firmware and code examples](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Code/README.md) · [Home Assistant and ESPHome](https://ditronix.github.io/projects/home-assistant/)
 
