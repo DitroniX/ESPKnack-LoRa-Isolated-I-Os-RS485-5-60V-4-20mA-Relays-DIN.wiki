@@ -1,5 +1,3 @@
-[Read the project updates](Updates).
-
 [![ESPKnack LoRa Interface and Controller](https://raw.githubusercontent.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/main/Datasheets%20and%20Information/ESPKnack%20Logo.png)](https://ditronix.github.io/projects/espknack/brochure/)
 
 # ESPKnack
@@ -9,7 +7,7 @@ ESPKnack is an ESP32-C6 controller with an SX1262 LoRa radio, galvanically isola
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Jumper settings](https://docs.ditronix.net/projects/espknack/Jumpers) · [Board devices](https://docs.ditronix.net/projects/espknack/Board-Devices-and-Functions) · [Schematics](https://docs.ditronix.net/projects/espknack/Schematic-Diagrams) · [Discussions](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/discussions)
+[Jumper settings](https://docs.ditronix.net/projects/espknack/Jumpers) · [Board devices](https://docs.ditronix.net/projects/espknack/Board-Devices-and-Functions) · [Schematics](https://docs.ditronix.net/projects/espknack/Schematic-Diagrams) · [Board updates](https://docs.ditronix.net/projects/espknack/Updates) · [Discussions](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/discussions)
 <!-- /ditronix-guide-links -->
 
 [Product brochure](https://ditronix.github.io/projects/espknack/brochure/) · [Firmware and code examples](https://github.com/DitroniX/ESPKnack-LoRa-Isolated-I-Os-RS485-5-60V-4-20mA-Relays-DIN/blob/main/Code/README.md) · [Home Assistant and ESPHome](https://ditronix.github.io/projects/home-assistant/)
